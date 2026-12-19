@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="190 185 1800 370" role="img" aria-label="DENCHO">
+<rect width="100%" height="100%" fill="white"/>
+<g fill="#000">
+<!-- E -->
+<path d="M 485 194 H 701 V 243 H 536 V 330 H 701 V 378 H 536 V 488 H 728 V 536 H 485 Z"/>
+<!-- D -->
+<path fill-rule="evenodd" d="M 194 194 H 343 C 439 194 512 269 512 365 C 512 461 439 536 343 536 H 194 Z M 244 242 V 488 H 343 C 405 488 455 433 455 365 C 455 297 405 242 343 242 Z"/>
+</g>
+<!-- the curved channel follows the D edge -->
+<path d="M 414 195 C 476 226 512 290 512 365 C 512 440 476 504 414 535" fill="none" stroke="white" stroke-width="10"/>
+<g fill="#000">
+<!-- N -->
+<path d="M 724 194 H 767 L 1080 536 H 1013 L 776 269 V 536 H 724 Z"/><path d="M 975 194 H 1026 V 300 L 975 390 Z"/>
+<!-- C: cubic curves for a continuous smooth contour -->
+<path d="M 1319 233 C 1286 207 1242 192 1196 192 C 1095 192 1017 268 1017 369 C 1017 470 1095 547 1196 547 C 1241 547 1286 530 1319 503 V 432 C 1291 476 1247 500 1196 500 C 1120 500 1066 444 1066 369 C 1066 294 1120 239 1196 239 C 1247 239 1291 262 1319 304 Z"/>
+</g>
+<!-- slim diagonal channel between N and C -->
+<path d="M 975 390 L 1093 523" fill="none" stroke="white" stroke-width="10"/>
+<g fill="#000">
+<!-- H -->
+<path d="M 1340 194 H 1391 V 330 H 1584 V 194 H 1636 V 536 H 1584 V 378 H 1391 V 536 H 1340 Z"/>
+<!-- O -->
+<path fill-rule="evenodd" d="M 1801 192 C 1905 192 1982 268 1982 369 C 1982 470 1905 547 1801 547 C 1697 547 1620 470 1620 369 C 1620 268 1697 192 1801 192 Z M 1801 239 C 1726 239 1670 294 1670 369 C 1670 444 1726 500 1801 500 C 1876 500 1932 444 1932 369 C 1932 294 1876 239 1801 239 Z"/>
+</g>
+<!-- narrow constant-width contour at H/O -->
+<path d="M 1639 278 C 1624 306 1616 337 1616 369 C 1616 401 1624 432 1639 460" fill="none" stroke="white" stroke-width="10"/>
+</svg>
+
+
+
+
